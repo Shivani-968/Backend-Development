@@ -1,0 +1,16 @@
+{
+  "name": "backenddevelopment",
+  "version": "1.0.0",
+  "description": "My First Backend Development Project Guided By Hitesh Sir",
+  "keywords": [
+    "javascript",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "Shivani Sinha",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
